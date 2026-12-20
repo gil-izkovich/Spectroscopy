@@ -1,0 +1,15 @@
+Exchange splitting E(singlet) - E(triplet):
+  3S: 1628 +- 3 cm^-1 (NIST 1628)
+  3P: 643 +- 9 cm^-1 (NIST 645)
+  3D: 5 +- 4 cm^-1 (NIST 3)
+  4S: 647 +- 7 cm^-1 (NIST 642)
+  4D: -1 +- 7 cm^-1 (NIST 2)
+Abramzon-Siegel energy differences (He nd->2p minus H Balmer line of the same n):
+  singlet 3d: -264 +- 4 cm^-1
+  singlet 4d: -258 +- 7 cm^-1
+  singlet 5d: -246 +- 9 cm^-1
+  singlet weighted mean: -261 +- 3 cm^-1
+  triplet 3d: 1779 +- 4 cm^-1
+  triplet 4d: 1790 +- 8 cm^-1
+  triplet weighted mean: 1782 +- 4 cm^-1
+2K(1s2p) = 2043 +- 5 cm^-1 = 0.253 eV (NIST 2048 cm^-1)

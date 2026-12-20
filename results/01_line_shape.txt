@@ -1,0 +1,6 @@
+Hg 435.83: chi2_red Gaussian 111, Lorentzian 772 (ratio 6.9), Voigt 77 (Gaussian sigma 0.147 nm, Lorentzian gamma 0.037 nm)
+Hg 546.07: chi2_red Gaussian 338, Lorentzian 1971 (ratio 5.8), Voigt 308 (Gaussian sigma 0.134 nm, Lorentzian gamma 0.012 nm)
+He 447.15: chi2_red Gaussian 140, Lorentzian 601 (ratio 4.3), Voigt 82 (Gaussian sigma 0.168 nm, Lorentzian gamma 0.081 nm)
+He 501.57: chi2_red Gaussian 230, Lorentzian 1320 (ratio 5.7), Voigt 159 (Gaussian sigma 0.138 nm, Lorentzian gamma 0.032 nm)
+He 706.52: chi2_red Gaussian 380, Lorentzian 2240 (ratio 5.9), Voigt 303 (Gaussian sigma 0.137 nm, Lorentzian gamma 0.018 nm)
+Rb 629.83: chi2_red Gaussian 51, Lorentzian 207 (ratio 4.1), Voigt 17 (Gaussian sigma 0.205 nm, Lorentzian gamma 0.169 nm)

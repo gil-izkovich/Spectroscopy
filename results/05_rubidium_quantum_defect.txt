@@ -1,0 +1,14 @@
+5P1/2: literature 794.760, calibrated 795.03(12) nm, +2.3 sigma, quantum defect 2.720
+5P3/2: literature 780.027, calibrated 780.15(12) nm, +1.1 sigma, quantum defect 2.707
+6P1/2: literature 421.553, calibrated 421.57(12) nm, +0.2 sigma, quantum defect 2.683
+6P3/2: literature 420.180, calibrated 420.20(12) nm, +0.1 sigma, quantum defect 2.670
+5D3/2: literature 761.893, calibrated 761.96(12) nm, +0.5 sigma, quantum defect 1.294
+5D5/2: literature 775.944, calibrated 775.96(12) nm, +0.2 sigma, quantum defect 1.294
+6D3/2: literature 620.631, calibrated 620.65(12) nm, +0.2 sigma, quantum defect 1.317
+6D5/2: literature 629.833, calibrated 629.98(12) nm, +1.2 sigma, quantum defect 1.318
+7S1/2: literature 728.000, calibrated 728.14(12) nm, +1.2 sigma, quantum defect 3.144
+7S1/2: literature 740.817, calibrated 740.80(12) nm, -0.1 sigma, quantum defect 3.144
+8S1/2: literature 607.076, calibrated 607.07(12) nm, -0.0 sigma, quantum defect 3.139
+8S1/2: literature 615.960, calibrated 616.05(12) nm, +0.8 sigma, quantum defect 3.140
+impurity line 766.66 +- 0.12 nm = potassium D line 766.490 nm
+impurity line 770.16 +- 0.12 nm = potassium D line 769.896 nm

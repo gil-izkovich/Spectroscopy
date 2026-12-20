@@ -1,0 +1,9 @@
+both slits 0.10 mm: FWHM 0.186 nm, valley/peak 0.00, max signal 8.4 a.u.
+both slits 0.20 mm: FWHM 0.387 nm, valley/peak 0.00, max signal 38.2 a.u.
+both slits 0.30 mm: FWHM 0.711 nm, valley/peak 0.01, max signal 49.7 a.u.
+both slits 0.40 mm: FWHM 1.063 nm, valley/peak 0.01, max signal 53.7 a.u.
+both slits 0.55 mm: FWHM 1.597 nm, valley/peak 0.04, max signal 57.5 a.u.
+both slits 0.50 mm: FWHM 1.351 nm, valley/peak 0.03, max signal 56.1 a.u.
+both slits 0.60 mm: FWHM 1.794 nm, valley/peak 0.15, max signal 58.7 a.u.
+both slits 0.70 mm: FWHM nan nm, valley/peak 0.78, max signal 60.2 a.u.
+both slits 1.00 mm: FWHM nan nm, valley/peak 0.96, max signal 64.9 a.u.

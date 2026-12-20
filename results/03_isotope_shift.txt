@@ -1,0 +1,7 @@
+run 1: D 655.797 nm, H 655.959 nm, separation 0.1618 nm (symmetric fit 0.1473 nm)
+run 2: D 655.796 nm, H 655.970 nm, separation 0.1745 nm (symmetric fit 0.1561 nm)
+run 3: D 655.798 nm, H 655.971 nm, separation 0.1726 nm (symmetric fit 0.1574 nm)
+run 4: D 655.799 nm, H 655.966 nm, separation 0.1665 nm (symmetric fit 0.1474 nm)
+separation 0.169 +- 0.003 (stat) +- 0.017 (line model) = 0.169 +- 0.017 nm; expected 0.179 nm (-0.6 sigma)
+m_D/m_H = 1.90 +- 0.17 (true value 1.999)
+deuterium fraction of the lamp: 84 % (equal emission of both isotopes assumed)

@@ -1,0 +1,10 @@
+correction = a0 + a1 * lambda_meas: a0 = 1.2340 nm, a1 = -0.001543
+chi2_red = 43.9, rms residual = 36 pm
+  Hg 404.656 nm: measured 404.010 +- 0.006, correction +0.646 nm
+  Hg 407.783 nm: measured 407.166 +- 0.007, correction +0.617 nm
+  Hg 435.833 nm: measured 435.302 +- 0.006, correction +0.531 nm
+  Hg 491.607 nm: measured 491.196 +- 0.007, correction +0.411 nm
+  Hg 546.074 nm: measured 545.636 +- 0.006, correction +0.438 nm
+  Hg 576.960 nm: measured 576.633 +- 0.006, correction +0.327 nm
+  Hg 579.066 nm: measured 578.711 +- 0.006, correction +0.355 nm
+instrument repeatability added to every line: 0.115 nm (+-0.2 nm, uniform)

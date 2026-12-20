@@ -1,0 +1,13 @@
+t=  0 s: D2 589.09 nm (FWHM 0.50), D1 589.71 nm (FWHM 0.46), area D2/D1 1.14
+t= 30 s: D2 589.12 nm (FWHM 0.38), D1 589.73 nm (FWHM 0.36), area D2/D1 1.12
+t= 60 s: D2 589.12 nm (FWHM 0.48), D1 589.74 nm (FWHM 0.50), area D2/D1 0.94
+t=120 s: D2 589.11 nm (FWHM 0.60), D1 589.74 nm (FWHM 0.64), area D2/D1 0.97
+t=180 s: D2 589.10 nm (FWHM 0.58), D1 589.73 nm (FWHM 0.66), area D2/D1 0.91
+t=300 s: D2 589.11 nm (FWHM 0.64), D1 589.75 nm (FWHM 0.64), area D2/D1 0.99
+t=600 s: D2 589.12 nm (FWHM 0.64), D1 589.76 nm (FWHM 0.64), area D2/D1 0.98
+3P level from D2: quantum defect 0.88
+3P level from D1: quantum defect 0.88
+3S ground state: quantum defect 1.37
+Doppler FWHM at 500 K: 2.0 pm
+Doppler FWHM at 2700 K: 4.6 pm
+temperature for a 0.4 nm Doppler width: 2.1e+07 K

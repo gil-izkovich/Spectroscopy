@@ -1,0 +1,5 @@
+n=3: calibrated 656.344 +- 0.116 nm (air), literature 656.279, +0.6 sigma
+n=4: calibrated 486.144 +- 0.116 nm (air), literature 486.135, +0.1 sigma
+n=5: calibrated 434.153 +- 0.116 nm (air), literature 434.047, +0.9 sigma
+R_H = (1.09667 +- 0.00014) x 10^7 m^-1, chi2_red = 0.20
+accepted R_H = 1.09678 x 10^7 m^-1: -0.8 sigma, -0.010 %
